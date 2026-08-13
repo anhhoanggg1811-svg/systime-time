@@ -1,0 +1,14 @@
+D:\Project\SystemTime\bin\Debug\net10.0\SystemTime.exe
+D:\Project\SystemTime\bin\Debug\net10.0\SystemTime.deps.json
+D:\Project\SystemTime\bin\Debug\net10.0\SystemTime.runtimeconfig.json
+D:\Project\SystemTime\bin\Debug\net10.0\SystemTime.dll
+D:\Project\SystemTime\bin\Debug\net10.0\SystemTime.pdb
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.AssemblyInfoInputs.cache
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.AssemblyInfo.cs
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.csproj.CoreCompileInputs.cache
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.dll
+D:\Project\SystemTime\obj\Debug\net10.0\refint\SystemTime.dll
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.pdb
+D:\Project\SystemTime\obj\Debug\net10.0\SystemTime.genruntimeconfig.cache
+D:\Project\SystemTime\obj\Debug\net10.0\ref\SystemTime.dll
